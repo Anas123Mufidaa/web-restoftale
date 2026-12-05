@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+# Local source material and project notes
+assets-source/
+docs/
+reference/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
